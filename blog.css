@@ -1,0 +1,163 @@
+#header .navbar-default {
+  background-color: transparent;
+  border: 20px;
+  margin-top: 20px;
+}
+.navbar-brand{
+  font-weight: bold;
+  font-size: 40px;
+  color: white;
+}
+#header .navbar-default .navbar-header>a{
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a {
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a:hover {
+  background-color: #FF298E;
+  height: 30px;
+  width: 90px;
+  padding-bottom: 30px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.overlay {
+ background: linear-gradient(rgba(173, 171, 171, 0.158),rgba(173, 171, 171, 0.158)),url("../images/pexels-bertellifotografia-11489977.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 600px;
+    color: #ffffff;
+    background-size: cover;
+    padding-top: 150px;
+
+}
+.overlay .row {
+  color: white;
+  position: absolute;
+  top: 300px;
+  left: 200px;
+}
+.overlay button {
+  background-color: #FF298E;
+  height: 30px;
+  width: 130px;
+  border: 2px solid #FF298E;
+  border-radius: 20px;
+  font-size: 10px;
+}
+.overlay .fa {
+  background-color: #B49CE8;
+  height: 30px;
+  width: 30px;
+  border-radius: 100px;
+  padding: 8px;
+  text-align: center;
+}
+/* blog part start */
+#blog{
+  background-color: antiquewhite;
+  padding-bottom: 50px;
+  padding-top: 60px;
+}
+#blog .h1{
+  font-weight: bold;
+  font-size: 60px;
+}
+
+#price {
+  background-color: #E6E6E6;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  color: #1E293B;
+}
+#price-box{
+  padding: 20px;
+}
+.boxx{
+    background: #1E293B;
+    padding: 40px 30px;
+    border-radius: 12px;
+    position: absolute;
+    top: -260px;
+    left: -350px;
+    color: #cbd5e1;
+}
+
+.boxx .h6{
+    font-size: 30px;
+    color: #cbd5e1;
+}
+
+.boxx span{
+    font-size: 60px;
+}
+
+.boxx button{
+    margin-top: 20px;
+    padding: 12px 30px;
+    color: black;
+    border-radius: 12px;
+}
+
+@media(max-width:767px){
+
+    #price-box{
+        padding: 40px 15px;
+    }
+
+    .boxx{
+        padding: 30px 20px;
+    }
+
+    .boxx span{
+        font-size: 45px;
+    }
+
+    .boxx button{
+        width: 100%;
+    }
+}
+/* invision part start */
+#invision .navbar-default {
+  background-color:#1E293B ;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+#invision .navbar-default .navbar-nav > li > a {
+  margin-left: 100px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#invision .navbar {
+  margin-bottom: 0px;
+}
+/* project part start */
+#project {
+  background-color: white;
+  padding-top: 70px;
+  padding-bottom: 80px;
+  color: gray;
+}
+#project button {
+  background-color: #FF298E;
+  height: 45px;
+  width: 200px;
+  border: 2px solid #FF298E;
+  border-radius: 25px;
+  color: white;
+  font-size: 12px;
+}
+/* footer part */
+#footer {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: gray;
+}
+#footer .fa{
+  font-size: 40px;
+}

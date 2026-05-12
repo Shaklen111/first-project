@@ -1,0 +1,125 @@
+#header .navbar-default {
+  background-color: transparent;
+  border: 20px;
+  margin-top: 20px;
+}
+.navbar-brand{
+  font-weight: bold;
+  font-size: 40px;
+  color: white;
+}
+#header .navbar-default .navbar-header>a{
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a {
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a:hover {
+  background-color: #FF298E;
+  height: 30px;
+  width: 90px;
+  padding-bottom: 30px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.overlay {
+  background: #2a379b;
+  background: linear-gradient(90deg, #2a379b 0%, #a40ceb 38%, #d611f0 70%);
+  height: 800px;
+}
+.overlay .row {
+  color: white;
+  position: absolute;
+  top: 300px;
+  left: 200px;
+}
+.overlay button {
+  background-color: #FF298E;
+  height: 30px;
+  width: 130px;
+  border: 2px solid #FF298E;
+  border-radius: 20px;
+  font-size: 10px;
+}
+.overlay .fa {
+  background-color: #B49CE8;
+  height: 30px;
+  width: 30px;
+  border-radius: 100px;
+  padding: 8px;
+  text-align: center;
+}
+/* sign in part */
+#contact{
+  background-color: black;
+  padding-top: 180px;
+  padding-bottom: 170px;
+}
+#signin{
+   background-color: white;
+  
+   
+}
+#contact .sing h1{
+  font-weight: bold;
+  color: white;
+}
+#signin .btn1{
+  color: white;
+padding: 15px 18px;
+  line-height: 0px;
+  border: 1px solid #4cae4c;
+  background-color: #5cb85c;
+  font-weight: bold;
+  border-radius: 4px;
+
+}
+.prettyline {
+  height: 5px;
+  border-top: 0;
+  background: #c4e17f;
+  border-radius: 5px;
+  background-image: -webkit-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: -moz-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: -o-linear-gradient(left, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+  background-image: linear-gradient(to right, #c4e17f, #c4e17f 12.5%, #f7fdca 12.5%, #f7fdca 25%, #fecf71 25%, #fecf71 37.5%, #f0776c 37.5%, #f0776c 50%, #db9dbe 50%, #db9dbe 62.5%, #c49cde 62.5%, #c49cde 75%, #669ae1 75%, #669ae1 87.5%, #62c2e4 87.5%, #62c2e4);
+}
+
+*/ Color line credit to ninjamonk: [[http://bootsnipp.com/snippets/featured/mix-amp-match-login]]
+
+/* project part start */
+#project {
+  background-color: white;
+  padding-top: 70px;
+  padding-bottom: 80px;
+  color: gray;
+}
+#project button {
+  background-color: #FF298E;
+  height: 45px;
+  width: 200px;
+  border: 2px solid #FF298E;
+  border-radius: 25px;
+  color: white;
+  font-size: 12px;
+}
+/* footer part */
+#footer .navbar-default {
+  background-color: #1E293B;
+  color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#footer
+#footer .navbar-default .navbar-nav > li > a {
+  color: white;
+}
+#footer .navbar-default .navbar-brand {
+  margin-top: -18px;
+}
+
+#footer .navbar {
+  margin-bottom: 0px;
+}

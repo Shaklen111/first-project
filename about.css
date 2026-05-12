@@ -1,0 +1,209 @@
+#header .navbar-default {
+  background-color: transparent;
+  border: 20px;
+  margin-top: 20px;
+}
+.navbar-brand{
+  font-weight: bold;
+  font-size: 40px;
+  color: white;
+}
+#header .navbar-default .navbar-header>a{
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a {
+  color: white;
+}
+#header .navbar-default .navbar-nav > li > a:hover {
+  background-color: #FF298E;
+  height: 30px;
+  width: 90px;
+  padding-bottom: 30px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+#about {
+  background-color: white;
+  padding-top: 40px;
+  padding-bottom: 0px;
+}
+.about-text{
+  padding-bottom: 40px;
+}
+#about .service {
+  position: absolute;
+  top: 80px;
+  left: 110px;
+}
+#about .h4 {
+  color: white;
+  text-align: center;
+  
+}
+#about img{
+  background-color: #1E293B;
+  border-radius: 12px;
+  transition: .6s;
+}
+#about .picture{
+  height: 360px;
+  width: 360px;
+}
+.h1{
+  font-weight: bold;
+}
+#about img:hover{
+    transform: translateY(-10px);
+}
+#about>figure>p{
+  color: white;
+  margin-top: -80px;
+}
+#about>figure>img{
+  padding-bottom: 80px;
+}
+#about figure {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+}
+#about .col-lg-4 {
+  box-shadow: 0px 0px 10px gainsboro;
+  height: 350px;
+  width: 350px;
+  margin-left: 30px;
+}
+#about .col-lg-4 {
+  margin-top: 20px;
+}
+
+#service{
+    padding: 80px 0;
+}
+
+.service-text{
+    max-width: 700px;
+    margin: 20px auto 50px;
+}
+
+.service-box{
+    background: #1E293B;
+    padding: 40px 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    transition: .4s;
+}
+
+.service-box:hover{
+    transform: translateY(-10px);
+}
+
+.service-box i{
+    font-size: 40px;
+    color: #ff5c1a;
+    margin-bottom: 20px;
+}
+
+.service-box .h3{
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.service-box p{
+    color: #cbd5e1;
+    line-height: 26px;
+}
+
+@media(max-width:767px){
+
+    #service{
+        padding: 60px 15px;
+    }
+
+    .service-box{
+        padding: 30px 20px;
+    }
+
+    .service-box i{
+        font-size: 35px;
+    }
+}
+
+#testimonial {
+  background-color: white;
+  padding-bottom: 40px;
+}
+
+#quote-carousel {
+  padding: 0 10px 30px 10px;
+  margin-top: 10px;
+}
+
+/* Control buttons  */
+#quote-carousel .carousel-control {
+  background: none;
+  color: #222;
+  font-size: 2.3em;
+  text-shadow: none;
+  margin-top: 30px;
+}
+
+/* Changes the position of the indicators */
+#quote-carousel .carousel-indicators {
+  right: 50%;
+  top: auto;
+  bottom: 0;
+  margin-right: -19px;
+}
+
+/* Changes the color of the indicators */
+#quote-carousel .carousel-indicators li {
+  border: 3px solid #070607;
+}
+#quote-carousel .carousel-indicators li .active {
+  background-color: white;
+}
+
+/* End carousel */
+.item blockquote {
+  border-left: none;
+  margin: 0;
+}
+.item blockquote .row > div:first-child {
+  padding-right: 0;
+}
+.item blockquote div:last-child {
+  padding-left: 0;
+}
+.item blockquote p {
+  color: #7d7c7e;
+  font-size: 27px;
+  line-height: 1.8em;
+  margin-top: 20px;
+}
+.item blockquote .h3 {
+  color: #111111;
+  font-size: 16px;
+  font-weight: bold;
+}
+/* footer part */
+#footer .navbar-default {
+  background-color: #1E293B;
+  color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#footer
+#footer .navbar-default .navbar-nav > li > a {
+  color: white;
+}
+#footer .navbar-default .navbar-brand {
+  margin-top: -18px;
+}
+
+#footer .navbar {
+  margin-bottom: 0px;
+}
